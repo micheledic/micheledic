@@ -114,26 +114,26 @@
 
 | | PR | Repo | Branch | Aperta | Età |
 |:-:|---|---|:-:|---|:-:|
-| ✨ `IMP` | [l10n_it_edi: add RF20, RF21 tax systems and FatturaPA 1.10 schemas](https://github.com/odoo/odoo/pull/312411) | `odoo/odoo` | `18.0` | `2026-12-21` | 🟢 5g |
-| 🐛 `FIX` | [l10n_it_financial_statements_report: non dipendere più dagli asset di ](https://github.com/OCA/l10n-italy/pull/5526) | `OCA/l10n-italy` | `19.0` | `2026-12-21` | 🟢 5g |
-| 🐛 `FIX` | [account_payment_return: keep the is_refund anchor of the payment label](https://github.com/OCA/account-payment/pull/1029) | `OCA/account-payment` | `20.0` | `2026-12-14` | 🟢 12g |
-| 🐛 `FIX` | [l10n_it_edi_extension: remove website=True from the preview route](https://github.com/OCA/l10n-italy/pull/5499) | `OCA/l10n-italy` | `19.0` | `2026-12-11` | 🟢 15g |
-| 🚚 `MIG` | [auth_oidc: Migration to 20.0](https://github.com/OCA/server-auth/pull/1036) | `OCA/server-auth` | `20.0` | `2026-10-12` | 🟡 75g |
-| 🐛 `FIX` | [account_fiscal_position_allowed_journal: fix journal selection with fi](https://github.com/OCA/account-financial-tools/pull/2403) | `OCA/account-financial-tools` | `19.0` | `2026-10-08` | 🟡 79g |
-| 🐛 `FIX` | [product_multi_company: drop form company_id before write chain](https://github.com/OCA/multi-company/pull/1068) | `OCA/multi-company` | `19.0` | `2026-10-08` | 🟡 79g |
-| 🚚 `MIG` | [account_fiscal_year_closing: Migration to 20.0](https://github.com/OCA/account-closing/pull/395) | `OCA/account-closing` | `20.0` | `2026-10-06` | 🟡 81g |
-| 🐛 `FIX` | [account_financial_report: trial balance grouped by analytic account](https://github.com/OCA/account-financial-reporting/pull/1585) | `OCA/account-financial-reporting` | `19.0` | `2026-10-05` | 🟡 82g |
-| 🚚 `MIG` | [account_financial_report: Migration to 20.0](https://github.com/OCA/account-financial-reporting/pull/1584) | `OCA/account-financial-reporting` | `20.0` | `2026-10-05` | 🟡 82g |
-| ✨ `IMP` | [web: stop sending the unused token in file downloads](https://github.com/odoo/odoo/pull/291249) | `odoo/odoo` | `master` | `2026-09-30` | 🟡 87g |
-| 🐛 `FIX` | [stock: find push rule based on active companies](https://github.com/odoo/odoo/pull/290172) | `odoo/odoo` | `17.0` | `2026-09-23` | 🔴 94g |
-| 🐛 `FIX` | [l10n_it_riba_oca: balance the settlement move on a partial slip](https://github.com/OCA/l10n-italy/pull/5336) | `OCA/l10n-italy` | `18.0` | `2026-09-22` | 🔴 95g |
-| 🚚 `MIG` | [product_multi_company_stock: Migration to 19.0](https://github.com/OCA/multi-company/pull/1060) | `OCA/multi-company` | `19.0` | `2026-09-22` | 🔴 95g |
-| 🚚 `MIG` | [account_fiscal_position_allowed_journal](https://github.com/OCA/account-financial-tools/pull/2391) | `OCA/account-financial-tools` | `18.0` | `2026-09-22` | 🔴 95g |
-| ⚡ `PERF` | [stock: build the forecast report lines without per-line reads](https://github.com/odoo/odoo/pull/289241) | `odoo/odoo` | `19.0` | `2026-09-18` | 🔴 99g |
-| 🐛 `FIX` | [l10n_it_asset_management: monthly depreciation pro rata](https://github.com/OCA/l10n-italy/pull/5300) | `OCA/l10n-italy` | `18.0` | `2026-09-04` | 🔴 113g |
-| ⚡ `PERF` | [stock: skip report line details in forecast availability](https://github.com/odoo/odoo/pull/286695) | `odoo/odoo` | `19.0` | `2026-09-04` | 🔴 113g |
-| 🐛 `FIX` | [l10n_it_edi_doi_extension: wrong sign on sale refunds in _compute_invo](https://github.com/OCA/l10n-italy/pull/5297) | `OCA/l10n-italy` | `18.0` | `2026-09-02` | 🔴 115g |
-| 🐛 `FIX` | [tools: export code terms from nested addons paths](https://github.com/odoo/odoo/pull/285970) | `odoo/odoo` | `17.0` | `2026-09-01` | 🔴 116g |
+| ✨ `IMP` | [l10n_it_edi: add RF20, RF21 tax systems and FatturaPA 1.10 schemas](https://github.com/odoo/odoo/pull/312411) | `odoo/odoo` | `18.0` | `2026-12-21` | 🟢 6g |
+| 🐛 `FIX` | [l10n_it_financial_statements_report: non dipendere più dagli asset di ](https://github.com/OCA/l10n-italy/pull/5526) | `OCA/l10n-italy` | `19.0` | `2026-12-21` | 🟢 6g |
+| 🐛 `FIX` | [account_payment_return: keep the is_refund anchor of the payment label](https://github.com/OCA/account-payment/pull/1029) | `OCA/account-payment` | `20.0` | `2026-12-14` | 🟢 13g |
+| 🐛 `FIX` | [l10n_it_edi_extension: remove website=True from the preview route](https://github.com/OCA/l10n-italy/pull/5499) | `OCA/l10n-italy` | `19.0` | `2026-12-11` | 🟢 16g |
+| 🚚 `MIG` | [auth_oidc: Migration to 20.0](https://github.com/OCA/server-auth/pull/1036) | `OCA/server-auth` | `20.0` | `2026-10-12` | 🟡 76g |
+| 🐛 `FIX` | [account_fiscal_position_allowed_journal: fix journal selection with fi](https://github.com/OCA/account-financial-tools/pull/2403) | `OCA/account-financial-tools` | `19.0` | `2026-10-08` | 🟡 80g |
+| 🐛 `FIX` | [product_multi_company: drop form company_id before write chain](https://github.com/OCA/multi-company/pull/1068) | `OCA/multi-company` | `19.0` | `2026-10-08` | 🟡 80g |
+| 🚚 `MIG` | [account_fiscal_year_closing: Migration to 20.0](https://github.com/OCA/account-closing/pull/395) | `OCA/account-closing` | `20.0` | `2026-10-06` | 🟡 82g |
+| 🐛 `FIX` | [account_financial_report: trial balance grouped by analytic account](https://github.com/OCA/account-financial-reporting/pull/1585) | `OCA/account-financial-reporting` | `19.0` | `2026-10-05` | 🟡 83g |
+| 🚚 `MIG` | [account_financial_report: Migration to 20.0](https://github.com/OCA/account-financial-reporting/pull/1584) | `OCA/account-financial-reporting` | `20.0` | `2026-10-05` | 🟡 83g |
+| ✨ `IMP` | [web: stop sending the unused token in file downloads](https://github.com/odoo/odoo/pull/291249) | `odoo/odoo` | `master` | `2026-09-30` | 🟡 88g |
+| 🐛 `FIX` | [stock: find push rule based on active companies](https://github.com/odoo/odoo/pull/290172) | `odoo/odoo` | `17.0` | `2026-09-23` | 🔴 95g |
+| 🐛 `FIX` | [l10n_it_riba_oca: balance the settlement move on a partial slip](https://github.com/OCA/l10n-italy/pull/5336) | `OCA/l10n-italy` | `18.0` | `2026-09-22` | 🔴 96g |
+| 🚚 `MIG` | [product_multi_company_stock: Migration to 19.0](https://github.com/OCA/multi-company/pull/1060) | `OCA/multi-company` | `19.0` | `2026-09-22` | 🔴 96g |
+| 🚚 `MIG` | [account_fiscal_position_allowed_journal](https://github.com/OCA/account-financial-tools/pull/2391) | `OCA/account-financial-tools` | `18.0` | `2026-09-22` | 🔴 96g |
+| ⚡ `PERF` | [stock: build the forecast report lines without per-line reads](https://github.com/odoo/odoo/pull/289241) | `odoo/odoo` | `19.0` | `2026-09-18` | 🔴 100g |
+| 🐛 `FIX` | [l10n_it_asset_management: monthly depreciation pro rata](https://github.com/OCA/l10n-italy/pull/5300) | `OCA/l10n-italy` | `18.0` | `2026-09-04` | 🔴 114g |
+| ⚡ `PERF` | [stock: skip report line details in forecast availability](https://github.com/odoo/odoo/pull/286695) | `odoo/odoo` | `19.0` | `2026-09-04` | 🔴 114g |
+| 🐛 `FIX` | [l10n_it_edi_doi_extension: wrong sign on sale refunds in _compute_invo](https://github.com/OCA/l10n-italy/pull/5297) | `OCA/l10n-italy` | `18.0` | `2026-09-02` | 🔴 116g |
+| 🐛 `FIX` | [tools: export code terms from nested addons paths](https://github.com/odoo/odoo/pull/285970) | `odoo/odoo` | `17.0` | `2026-09-01` | 🔴 117g |
 
 <sub>🤖 = mergiata da bot (es. robodoo) · 📝 = draft · età: 🟢 &lt;30g 🟡 &lt;90g 🔴 stale</sub>
 
@@ -144,7 +144,7 @@
   <img alt="snake" src="assets/snake.svg"/>
 </picture>
 
-<sub>⚙️ build <code>2026-12-27 04:29 UTC</code> · generato da GitHub Actions · `exit 0`</sub>
+<sub>⚙️ build <code>2026-12-28 04:55 UTC</code> · generato da GitHub Actions · `exit 0`</sub>
 
 </div>
 <!-- AUTO:END -->
